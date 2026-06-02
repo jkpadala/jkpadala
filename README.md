@@ -36,7 +36,6 @@ currently_learning:
   - Azure DevOps
   - Helm Charts
 
-fun_fact: I automate everything — including my coffee reminders ☕
 ```
 
 ---
