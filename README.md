@@ -23,7 +23,7 @@ name: Jeevan Kumar Padala
 role: DevOps Engineer
 location: Visakhapatnam, India 🇮🇳
 company: Vunathi Technologies
-experience: 1+ year
+
 
 focus:
   - Building automated CI/CD pipelines end-to-end
@@ -113,7 +113,7 @@ currently_learning:
 
 ## 💼 Professional Experience
 
-**DevOps Engineer @ Vunathi Technologies, Visakhapatnam** *(June 2025 – Present)*
+**DevOps Engineer @ Vunathi Technologies, Visakhapatnam**
 
 | What I Did | Impact |
 |---|---|
